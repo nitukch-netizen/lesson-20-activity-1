@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+</head>
+
+<body>
+
+    <button onclick="myfunction(5)">Execute JS function</button>
+    <p id="output"></p>
+
+    <script>
+        function myfunction(x, y = 2) {
+            document.getElementById("output").innerText = x * y;
+        }
+    </script>
+
+</body>
+
+</html>
